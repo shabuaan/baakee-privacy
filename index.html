@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baakee privacy policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mute:light-dark(#5b5f6b,#a4a7b6);--acc:light-dark(#1d2bd8,#9aa3ff);--line:light-dark(#e3e4ea,#262838);--panel:light-dark(#f2f3fb,#161829)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:48px 20px 72px}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.1}
+h1{font-size:clamp(34px,6vw,48px);margin:0 0 8px}
+h2{font-size:24px;margin:40px 0 8px}
+p,li{max-width:68ch}
+ul{padding-left:1.2em}li{margin:6px 0}
+.meta{color:var(--mute);font-size:15px;margin:0 0 28px}
+.sum{background:var(--panel);border-left:4px solid var(--acc);padding:18px 20px;border-radius:4px;margin:0 0 8px}
+.sum p{margin:0;font-size:18px}
+.sum strong{color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:12px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600}}
+</style>
+</head>
+<body>
+<main>
+<h1>Baakee privacy policy</h1>
+<p class="meta">Effective 23 December 2026 · applies to the Baakee app for Android (com.baakee.myapp)</p>
+
+<div class="sum"><p><strong>Your budget never leaves your phone.</strong> Baakee has no account, no server and no internet access. We do not collect, receive, sell or share any of your data.</p></div>
+
+<h2>What Baakee stores, and where</h2>
+<p>Everything you enter is stored only on your device, inside Baakee's private app storage, which other apps cannot read.</p>
+<table class="stack">
+<thead><tr><th>Data</th><th>Why</th><th>How it is kept</th></tr></thead>
+<tbody>
+<tr><td data-l="Data">Budgets, income, expenses, notes, categories and people profiles you create</td><td data-l="Why">To plan and track your money</td><td data-l="How it is kept">Encrypted on the phone with AES-256-GCM, using a key derived from your passcode</td></tr>
+<tr><td data-l="Data">Optional PIN</td><td data-l="Why">Quick unlock</td><td data-l="How it is kept">Encrypted on the phone; never stored as plain text</td></tr>
+<tr><td data-l="Data">Fingerprint or face unlock</td><td data-l="Why">Quick unlock</td><td data-l="How it is kept">Handled by Android. Baakee never sees or stores your fingerprint or face data</td></tr>
+<tr><td data-l="Data">Display settings (theme, hide amounts, month view)</td><td data-l="Why">Remember your preferences</td><td data-l="How it is kept">On the phone; contain no amounts or names</td></tr>
+</tbody>
+</table>
+
+<h2>Bank of Maldives notifications (optional)</h2>
+<p>If you turn on bank notification capture in Settings and grant Android's notification access, Baakee reads notifications from the Bank of Maldives app only, to suggest transactions for you to review. Specifically:</p>
+<ul>
+<li>Notifications from every other app are ignored and never read or stored.</li>
+<li>Only Bank of Maldives notifications that mention an MVR amount are kept: their title, text and time.</li>
+<li>They are held briefly in Baakee's private storage and moved into your encrypted budget the next time you unlock. You decide whether to add, change or discard each one.</li>
+<li>Nothing is sent anywhere. Turning the feature off deletes anything waiting, and you can remove notification access at any time in Android settings.</li>
+</ul>
+
+<h2>No internet, no tracking</h2>
+<ul>
+<li>The app does not request internet access, so it cannot send data off your phone.</li>
+<li>No analytics, advertising, crash reporting or third-party code that collects data.</li>
+<li>Baakee data is excluded from Android cloud backups and device-to-device transfers.</li>
+</ul>
+
+<h2>Backups and exports you make</h2>
+<p>You can export an encrypted backup file or an Excel file. These are saved only where you choose. Once you save or share them, they are under your control; keep them somewhere safe, as an Excel export is not encrypted.</p>
+
+<h2>Keeping or deleting your data</h2>
+<p>Your data stays on your phone until you delete it. You can delete a month, a budget or a person's profile in the app, or remove everything by clearing Baakee's storage or uninstalling the app. Because we hold no copy, we cannot recover lost data or a forgotten passcode; use your recovery key or a backup.</p>
+
+<h2>Children</h2>
+<p>Baakee is not directed at children under 13 and collects no information from anyone.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date. If the app ever needs to collect or share data, this page will say so before that update is released.</p>
+
+<h2>Contact</h2>
+<p>For questions about this policy, contact the developer at the email address shown on Baakee's Google Play Store page.</p>
+
+<footer>Baakee · Privacy policy · Effective 23 December 2026</footer>
+</main>
+</body>
+</html>
